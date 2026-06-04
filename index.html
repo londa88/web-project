@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taverna Kakheti — მთავარი</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <!-- ========== NAVBAR ========== -->
+  <header>
+    <nav class="navbar" aria-label="მთავარი ნავიგაცია">
+      <a href="index.html" class="navbar__logo">Taverna <span>Kakheti</span></a>
+      <ul class="navbar__links">
+        <li><a href="index.html" class="active">მთავარი</a></li>
+        <li><a href="menu.html">მენიუ</a></li>
+        <li><a href="about.html">ჩვენ შესახებ</a></li>
+        <li><a href="reservation.html">ჯავშანი</a></li>
+        <li><a href="contact.html">კონტაქტი</a></li>
+      </ul>
+      <button class="navbar__burger" aria-label="მენიუ" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+
+  <main>
+
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg-pattern" aria-hidden="true"></div>
+      <div class="hero__content">
+        <span class="hero__eyebrow">კახური სამზარეულო · 1998 წლიდან</span>
+        <h1 class="hero__title" id="hero-title">
+          ნამდვილი <em>კახური</em><br>სუფრა
+        </h1>
+        <p class="hero__subtitle">
+          ტრადიციული გემოები, სახლის სიმყუდროვე და კახეთის ვაზის სული — ერთ სუფრაზე.
+        </p>
+        <div class="hero__cta-group">
+          <a href="reservation.html" class="btn btn--primary">ჯავშნის გამოძახება</a>
+          <a href="menu.html" class="btn btn--outline">მენიუს ნახვა</a>
+        </div>
+      </div>
+      <div class="hero__divider" aria-hidden="true"></div>
+    </section>
+
+
+    <!-- ========== FEATURES ========== -->
+    <section class="section" aria-labelledby="features-title">
+      <div class="section__header">
+        <span class="section__tag">რატომ ჩვენ</span>
+        <h2 class="section__title" id="features-title">ჩვენი გამორჩეულობა</h2>
+        <p class="section__subtitle">25 წლის გამოცდილება, ბუნებრივი პროდუქტები და სიყვარულით მომზადებული კერძები.</p>
+        <div class="gold-line" aria-hidden="true"></div>
+      </div>
+      <ul class="features-grid">
+        <li class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">🍷</div>
+          <h3 class="feature-card__title">კახური ღვინო</h3>
+          <p class="feature-card__text">პირდაპირ ოჯახური მარნიდან — ქვევრის ღვინო, რომელიც ჩვენს სუფრას განსაკუთრებულს ხდის.</p>
+        </li>
+        <li class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">🌿</div>
+          <h3 class="feature-card__title">ბუნებრივი პროდუქტი</h3>
+          <p class="feature-card__text">ადგილობრივი ფერმებიდან მიღებული სეზონური პროდუქტები-ყოველდღე ახალი.</p>
+        </li>
+        <li class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">👨‍🍳</div>
+          <h3 class="feature-card__title">ოსტატი მზარეული</h3>
+          <p class="feature-card__text">ოჯახური რეცეპტები, თაობიდან თაობამდე გადმოცემული და სიყვარულით შენახული.</p>
+        </li>
+        <li class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">🏡</div>
+          <h3 class="feature-card__title">სახლის სიმყუდროვე</h3>
+          <p class="feature-card__text">თბილი ატმოსფერო, სადაც ყოველი სტუმარი ოჯახის წევრივით გრძნობს თავს.</p>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ========== STATS BAR ========== -->
+    <div class="stats-bar" role="region" aria-label="სტატისტიკა">
+      <dl class="stats-grid">
+        <div class="stat">
+          <dt class="stat__label">წლის გამოცდილება</dt>
+          <dd class="stat__number" data-target="25" data-suffix="+">25+</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">კმაყოფილი სტუმარი</dt>
+          <dd class="stat__number" data-target="12000" data-suffix="+">24000+</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">ტრადიციული კერძი</dt>
+          <dd class="stat__number" data-target="48" data-suffix="">48</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">ჯილდო და აღიარება</dt>
+          <dd class="stat__number" data-target="7" data-suffix="">7</dd>
+        </div>
+      </dl>
+    </div>
+
+
+    <!-- ========== POPULAR DISHES ========== -->
+    <section class="section" aria-labelledby="popular-title">
+      <div class="section__header">
+        <span class="section__tag">პოპულარული</span>
+        <h2 class="section__title" id="popular-title">საყვარელი კერძები</h2>
+        <p class="section__subtitle">სტუმრების მიერ ყველაზე შეყვარებული კახური ტრადიციული კერძები.</p>
+        <div class="gold-line" aria-hidden="true"></div>
+      </div>
+      <ul class="menu-grid">
+        <li class="menu-item" data-cat="main">
+          <div class="menu-item__img-emoji" aria-hidden="true">🥩</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name">მწვადი</h3>
+            <p class="menu-item__desc">წალამზე შემწვარი კახური ღორის მწვადი, ახალი ბოსტნეულით.</p>
+            <div class="menu-item__footer">
+              <span class="menu-item__price">28 ₾</span>
+              <span class="menu-item__tag">მთავარი კერძი</span>
+            </div>
+          </div>
+        </li>
+        <li class="menu-item" data-cat="main">
+          <div class="menu-item__img-emoji" aria-hidden="true">🫕</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name">ჩაქაფული</h3>
+            <p class="menu-item__desc">ბატკნის ხორცი ტარხუნით და ადგილობრივი სანელებლებით — გაზაფხულის კერძი.</p>
+            <div class="menu-item__footer">
+              <span class="menu-item__price">32 ₾</span>
+              <span class="menu-item__tag">სეზონური</span>
+            </div>
+          </div>
+        </li>
+        <li class="menu-item" data-cat="starter">
+          <div class="menu-item__img-emoji" aria-hidden="true">🧀</div>
+          <div class="menu-item__body">
+            <h3 class="menu-item__name">აჭარული ხაჭაპური</h3>
+            <p class="menu-item__desc">გემის ფორმის ხაჭაპური სულგუნით, კვერცხით და კარაქით.</p>
+            <div class="menu-item__footer">
+              <span class="menu-item__price">18 ₾</span>
+              <span class="menu-item__tag">პოპულარული</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <div class="text-center mt-2">
+        <a href="menu.html" class="btn btn--outline">სრული მენიუ</a>
+      </div>
+    </section>
+
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="section" aria-labelledby="reviews-title">
+      <div class="section__header">
+        <span class="section__tag">სტუმრების მოსაზრება</span>
+        <h2 class="section__title" id="reviews-title">რას ამბობენ ჩვენი სტუმრები</h2>
+        <div class="gold-line" aria-hidden="true"></div>
+      </div>
+      <ul class="testimonials-grid">
+        <li class="testimonial-card">
+          <div class="testimonial-card__stars" aria-label="5 ვარსკვლავი">★★★★★</div>
+          <p class="testimonial-card__text">ყველაფერი სრულყოფილია! ნამდვილი კახური მწვადის გასინჯვა თუ გნებავთ, აქ უნდა მობრძანდეთ!</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">👤</div>
+            <div>
+              <p class="testimonial-card__name">ნინო ბერიძე</p>
+              <p class="testimonial-card__location">თბილისი, საქართველო</p>
+            </div>
+          </div>
+        </li>
+        <li class="testimonial-card">
+          <div class="testimonial-card__stars" aria-label="5 ვარსკვლავი">★★★★★</div>
+          <p class="testimonial-card__text">ქვევრის ღვინო და ჩაქაფული — მხოლოდ ამ კომბინაციის გულისთვისაც ღირს აქ ჩამოსვლა, უცხოელ სტუმრებთან შერცხვენილს არ დაგტოვებთ :დ.</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">👤</div>
+            <div>
+              <p class="testimonial-card__name">გიორგი რევაზიშვილი</p>
+              <p class="testimonial-card__location">ბათუმი, საქართველო</p>
+            </div>
+          </div>
+        </li>
+        <li class="testimonial-card">
+          <div class="testimonial-card__stars" aria-label="5 ვარსკვლავი">★★★★★</div>
+          <p class="testimonial-card__text">As a tourist, this was the highlight of my Georgia trip. Authentic food, warm hospitality and incredible wine. Highly recommended!</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">👤</div>
+            <div>
+              <p class="testimonial-card__name">Maria Kovacs</p>
+              <p class="testimonial-card__location">Budapest, Hungary</p>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ========== GALLERY PREVIEW ========== -->
+    <section class="section" aria-labelledby="gallery-title">
+      <div class="section__header">
+        <span class="section__tag">გალერეა</span>
+        <h2 class="section__title" id="gallery-title">ჩვენი სივრცე</h2>
+        <p class="section__subtitle">თითოეული კუთხე სიამოვნებით და სიყვარულით შექმნილი.</p>
+        <div class="gold-line" aria-hidden="true"></div>
+      </div>
+      <div class="gallery-grid" role="list" aria-label="ფოტოგალერეა">
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="ტავერნის ინტერიერი">
+          🏺
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="კახური სუფრა">
+          🍽️
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="ღვინის მარანი">
+          🍷
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="გარე ტერასა">
+          🌿
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="ხაჭაპური">
+          🧀
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="ტრადიციული კერამიკა">
+          🏛️
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <p class="footer__brand">Taverna Kakheti</p>
+        <p class="footer__tagline">კახური სამზარეულოს ტრადიცია, 1998 წლიდან. ყოველი სუფრა — მოგზაურობა კახეთის გულში.</p>
+        <div class="footer__social" aria-label="სოციალური ქსელები">
+          <button class="footer__social-btn" aria-label="Facebook">f</button>
+          <button class="footer__social-btn" aria-label="Instagram">ig</button>
+          <button class="footer__social-btn" aria-label="TikTok">tt</button>
+        </div>
+      </div>
+      <nav aria-label="სწრაფი ბმულები">
+        <p class="footer__col-title">ნავიგაცია</p>
+        <ul class="footer__links">
+          <li><a href="index.html">მთავარი</a></li>
+          <li><a href="menu.html">მენიუ</a></li>
+          <li><a href="about.html">ჩვენ შესახებ</a></li>
+          <li><a href="reservation.html">ჯავშანი</a></li>
+          <li><a href="contact.html">კონტაქტი</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer__col-title">სამუშაო საათები</p>
+        <ul class="footer__links">
+          <li>ორშ–პარ: 12:00–23:00</li>
+          <li>შაბ–კვი: 11:00–24:00</li>
+          <li>სადღესასწ.: 11:00–24:00</li>
+        </ul>
+      </div>
+      <address>
+        <p class="footer__col-title">კონტაქტი</p>
+        <ul class="footer__links">
+          <li>📍 კახეთის ქ. 7, თელავი</li>
+          <li>📞 +995 555 22 33 44</li>
+          <li>✉️ info@tavernakakheti.ge</li>
+        </ul>
+      </address>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2024 Taverna Kakheti. ყველა უფლება დაცულია.</span>
+      <span>შექმნილია ❤️-ით კახეთში</span>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+

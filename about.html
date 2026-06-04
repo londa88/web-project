@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taverna Kakheti — ჩვენ შესახებ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <!-- ========== NAVBAR ========== -->
+  <header>
+    <nav class="navbar" aria-label="მთავარი ნავიგაცია">
+      <a href="index.html" class="navbar__logo">Taverna <span>Kakheti</span></a>
+      <ul class="navbar__links">
+        <li><a href="index.html">მთავარი</a></li>
+        <li><a href="menu.html">მენიუ</a></li>
+        <li><a href="about.html" class="active">ჩვენ შესახებ</a></li>
+        <li><a href="reservation.html">ჯავშანი</a></li>
+        <li><a href="contact.html">კონტაქტი</a></li>
+      </ul>
+      <button class="navbar__burger" aria-label="მენიუ" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+
+  <main>
+
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero" aria-labelledby="about-page-title">
+      <nav class="breadcrumb" aria-label="ბრედქრამბი">
+        <a href="index.html">მთავარი</a>
+        <span class="breadcrumb__sep" aria-hidden="true">›</span>
+        <span aria-current="page">ჩვენ შესახებ</span>
+      </nav>
+      <h1 class="page-hero__title" id="about-page-title">ჩვენი <em>ისტორია</em></h1>
+      <p class="page-hero__subtitle">25 წელია ვიცავთ კახური სუფრის ტრადიციებს და ვტკბებით ყოველი სტუმრის ღიმილით.</p>
+    </section>
+
+
+    <!-- ========== STORY ========== -->
+    <section class="section" aria-labelledby="story-title">
+      <article class="story-grid">
+        <div class="story-visual animate-float" role="img" aria-label="ტავერნის გამოსახულება">🏺</div>
+        <div class="story-text">
+          <p class="story-text__tag">ჩვენი ისტორია</p>
+          <h2 class="story-text__title" id="story-title">1998 წლიდან — კახეთის გულიდან</h2>
+          <p>Taverna Kakheti დაარსდა 1998 წელს, როდესაც გელა და მარინა ბეჟანიშვილებმა გადაწყვიტეს, ოჯახის სამზარეულოს ტრადიციები ყველასთვის გაეზიარებინათ. პირველი მაგიდები შეიკრა პატარა ეზოში, სახლის ვარდების და ვაზის ქვეშ.</p>
+          <p>დღეს ჩვენ 60 სტუმარს ვიტევთ ერთდროულად, მაგრამ ჩვენი სუფრა ისევე სავსეა სიყვარულით, სიამოვნებით და ოჯახური სიმყუდროვით, როგორც პირველ დღეს.</p>
+          <p>ყველა რეცეპტი ოჯახის მემკვიდრეობაა. ჩვენი მზარეულები — ბეჟანიშვილების ოჯახის მესამე თაობა — ყოველ კერძს ამზადებენ ისე, თითქოს ახლობელი სტუმრები ეწვიეს.</p>
+          <a href="reservation.html" class="btn btn--primary" style="margin-top: 1.5rem;">ეწვიეთ ჩვენ</a>
+        </div>
+      </article>
+    </section>
+
+
+    <!-- ========== VALUES ========== -->
+    <section class="section" aria-labelledby="values-title">
+      <div class="section__header">
+        <span class="section__tag">ჩვენი ღირებულებები</span>
+        <h2 class="section__title" id="values-title">რაც ჩვენ გვამოძრავებს</h2>
+        <div class="gold-line" aria-hidden="true"></div>
+      </div>
+      <ul class="features-grid">
+        <li class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">❤️</div>
+          <h3 class="feature-card__title">სიყვარული</h3>
+          <p class="feature-card__text">ყოველი კერძი მზადდება სიყვარულით. ეს ჩვენი ფილოსოფიის საფუძველია.</p>
+        </li>
+        <li class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">🌱</div>
+          <h3 class="feature-card__title">ბუნებრიობა</h3>
+          <p class="feature-card__text">არ ვიყენებთ ხელოვნურ სანელებლებს. ყველაფერი ბუნებრივი, ადგილობრივია.</p>
+        </li>
+        <li class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">📜</div>
+          <h3 class="feature-card__title">ტრადიცია</h3>
+          <p class="feature-card__text">ჩვენი რეცეპტები ასწლოვანი ქართული კულინარიული ტრადიციის ნაწილია.</p>
+        </li>
+        <li class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">🤝</div>
+          <h3 class="feature-card__title">სტუმართმოყვარეობა</h3>
+          <p class="feature-card__text">ქართული სტუმართმოყვარეობა — ჩვენი ყველაზე ძვირფასი ტრადიცია.</p>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ========== STATS ========== -->
+    <div class="stats-bar" role="region" aria-label="ჩვენი მიღწევები">
+      <dl class="stats-grid">
+        <div class="stat">
+          <dt class="stat__label">წლის გამოცდილება</dt>
+          <dd class="stat__number" data-target="25" data-suffix="+">25+</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">კმაყოფილი სტუმარი</dt>
+          <dd class="stat__number" data-target="12000" data-suffix="+">12000+</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">ტრადიციული კერძი</dt>
+          <dd class="stat__number" data-target="48" data-suffix="">48</dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__label">ჯილდო</dt>
+          <dd class="stat__number" data-target="7" data-suffix="">7</dd>
+        </div>
+      </dl>
+    </div>
+
+
+    <!-- ========== TEAM ========== -->
+    <section class="section" aria-labelledby="team-title">
+      <div class="section__header">
+        <span class="section__tag">გუნდი</span>
+        <h2 class="section__title" id="team-title">ჩვენი ოჯახი</h2>
+        <p class="section__subtitle">გამოცდილი, სტუმართმოყვარე ადამიანები, რომლებიც თქვენს კმაყოფილებაზე ზრუნავენ.</p>
+        <div class="gold-line" aria-hidden="true"></div>
+      </div>
+      <ul class="team-grid">
+        <li class="team-card">
+          <div class="team-card__avatar" aria-hidden="true">👨‍🍳</div>
+          <h3 class="team-card__name">გელა ბეჟანიშვილი</h3>
+          <p class="team-card__role">დამფუძნებელი &amp; მთავარი მზარეული</p>
+        </li>
+        <li class="team-card">
+          <div class="team-card__avatar" aria-hidden="true">👩‍🍳</div>
+          <h3 class="team-card__name">მარინა ბეჟანიშვილი</h3>
+          <p class="team-card__role">დამფუძნებელი &amp; მასპინძელი</p>
+        </li>
+        <li class="team-card">
+          <div class="team-card__avatar" aria-hidden="true">🧑‍🍳</div>
+          <h3 class="team-card__name">ნიკა ბეჟანიშვილი</h3>
+          <p class="team-card__role">სუ-შეფი</p>
+        </li>
+        <li class="team-card">
+          <div class="team-card__avatar" aria-hidden="true">🍷</div>
+          <h3 class="team-card__name">თამარ სომხიშვილი</h3>
+          <p class="team-card__role">სომელიე</p>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ========== GALLERY ========== -->
+    <section class="section" aria-labelledby="about-gallery-title">
+      <div class="section__header">
+        <span class="section__tag">გალერეა</span>
+        <h2 class="section__title" id="about-gallery-title">ჩვენი ადგილი</h2>
+        <p class="section__subtitle">კახეთის ვაზის ქვეშ, სადაც ყოველი წუთი განსაკუთრებულია.</p>
+        <div class="gold-line" aria-hidden="true"></div>
+      </div>
+      <div class="gallery-grid" role="list" aria-label="ფოტოგალერეა">
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="რესტორნის ინტერიერი">
+          🏺
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="ვაზის ეზო">
+          🍇
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="ქვევრის მარანი">
+          🍷
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="სამზარეულო">
+          🔥
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="სუფრა">
+          🍽️
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+        <div class="gallery-item" role="listitem" tabindex="0" aria-label="ღამის ატმოსფერო">
+          🌙
+          <div class="gallery-item__overlay" aria-hidden="true">🔍</div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <p class="footer__brand">Taverna Kakheti</p>
+        <p class="footer__tagline">კახური სამზარეულოს ტრადიცია, 1998 წლიდან.</p>
+        <div class="footer__social" aria-label="სოციალური ქსელები">
+          <button class="footer__social-btn" aria-label="Facebook">f</button>
+          <button class="footer__social-btn" aria-label="Instagram">ig</button>
+          <button class="footer__social-btn" aria-label="TikTok">tt</button>
+        </div>
+      </div>
+      <nav aria-label="სწრაფი ბმულები">
+        <p class="footer__col-title">ნავიგაცია</p>
+        <ul class="footer__links">
+          <li><a href="index.html">მთავარი</a></li>
+          <li><a href="menu.html">მენიუ</a></li>
+          <li><a href="about.html">ჩვენ შესახებ</a></li>
+          <li><a href="reservation.html">ჯავშანი</a></li>
+          <li><a href="contact.html">კონტაქტი</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer__col-title">სამუშაო საათები</p>
+        <ul class="footer__links">
+          <li>ორშ–პარ: 12:00–23:00</li>
+          <li>შაბ–კვი: 11:00–24:00</li>
+          <li>სადღესასწ.: 11:00–24:00</li>
+        </ul>
+      </div>
+      <address>
+        <p class="footer__col-title">კონტაქტი</p>
+        <ul class="footer__links">
+          <li>📍 კახეთის ქ. 7, თელავი</li>
+          <li>📞 +995 350 22 33 44</li>
+          <li>✉️ info@tavernakakheti.ge</li>
+        </ul>
+      </address>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2024 Taverna Kakheti. ყველა უფლება დაცულია.</span>
+      <span>შექმნილია ❤️-ით კახეთში</span>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+

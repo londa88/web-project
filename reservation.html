@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taverna Kakheti — ჯავშანი</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <!-- ========== NAVBAR ========== -->
+  <header>
+    <nav class="navbar" aria-label="მთავარი ნავიგაცია">
+      <a href="index.html" class="navbar__logo">Taverna <span>Kakheti</span></a>
+      <ul class="navbar__links">
+        <li><a href="index.html">მთავარი</a></li>
+        <li><a href="menu.html">მენიუ</a></li>
+        <li><a href="about.html">ჩვენ შესახებ</a></li>
+        <li><a href="reservation.html" class="active">ჯავშანი</a></li>
+        <li><a href="contact.html">კონტაქტი</a></li>
+      </ul>
+      <button class="navbar__burger" aria-label="მენიუ" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+
+  <main>
+
+
+    <!-- ========== PAGE HERO ========== -->
+    <section class="page-hero" aria-labelledby="reservation-page-title">
+      <nav class="breadcrumb" aria-label="ბრედქრამბი">
+        <a href="index.html">მთავარი</a>
+        <span class="breadcrumb__sep" aria-hidden="true">›</span>
+        <span aria-current="page">ჯავშანი</span>
+      </nav>
+      <h1 class="page-hero__title" id="reservation-page-title">მაგიდის <em>ჯავშანი</em></h1>
+      <p class="page-hero__subtitle">დაჯავშნეთ მაგიდა და ჩვენ ყველაფერს მოვამზადებთ თქვენი განსაკუთრებული საღამოსთვის.</p>
+    </section>
+
+
+    <!-- ========== RESERVATION SECTION ========== -->
+    <section class="section" aria-labelledby="res-form-title">
+      <div class="reservation-wrapper">
+
+
+        <!-- INFO SIDEBAR -->
+        <aside class="reservation-info" aria-label="ჯავშნის ინფორმაცია">
+
+
+          <div class="info-block">
+            <h2 class="info-block__title">🕐 სამუშაო საათები</h2>
+            <div class="info-block__text">
+              <p><strong>ორშაბათი – პარასკევი</strong><br>12:00 – 23:00</p>
+              <br>
+              <p><strong>შაბათი – კვირა</strong><br>11:00 – 24:00</p>
+              <br>
+              <p><strong>სადღესასწაულო დღეები</strong><br>11:00 – 24:00</p>
+            </div>
+          </div>
+
+
+          <div class="info-block">
+            <h2 class="info-block__title">👥 ჯგუფური ვახშამი</h2>
+            <p class="info-block__text">10+ სტუმრის შემთხვევაში გთხოვთ დაგვიკავშირდეთ პირდაპირ ტელეფონით ან ელ-ფოსტით სპეციალური მოწყობისთვის.</p>
+          </div>
+
+
+          <div class="info-block">
+            <h2 class="info-block__title">📋 გასათვალისწინებელი</h2>
+            <p class="info-block__text">ჯავშანი ინახება 15 წუთის განმავლობაში. დაგვიანების შემთხვევაში გთხოვთ წინასწარ გვაცნობოთ. ჯავშნის გაუქმება შესაძლებელია 2 საათით ადრე.</p>
+          </div>
+
+
+          <div class="info-block">
+            <h2 class="info-block__title">📞 პირდაპირი კავშირი</h2>
+            <p class="info-block__text">+995 555 22 33 44<br>info@tavernakakheti.ge</p>
+          </div>
+
+
+        </aside>
+
+
+        <!-- RESERVATION FORM -->
+        <div>
+          <h2 class="contact-info__title" id="res-form-title">შეავსეთ ფორმა</h2>
+
+
+          <form class="form" id="reservationForm" novalidate aria-label="ჯავშნის ფორმა">
+
+
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="res-name">სახელი და გვარი <abbr title="სავალდებულო">*</abbr></label>
+                <input
+                  class="form__input"
+                  type="text"
+                  id="res-name"
+                  name="name"
+                  placeholder="მაგ. გიორგი ბერიძე"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="res-phone">ტელეფონი <abbr title="სავალდებულო">*</abbr></label>
+                <input
+                  class="form__input"
+                  type="tel"
+                  id="res-phone"
+                  name="phone"
+                  placeholder="+995 5XX XX XX XX"
+                  required
+                  autocomplete="tel"
+                />
+              </div>
+            </div>
+
+
+            <div class="form__group">
+              <label class="form__label" for="res-email">ელ-ფოსტა</label>
+              <input
+                class="form__input"
+                type="email"
+                id="res-email"
+                name="email"
+                placeholder="magali@email.com"
+                autocomplete="email"
+              />
+            </div>
+
+
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="res-date">თარიღი <abbr title="სავალდებულო">*</abbr></label>
+                <input
+                  class="form__input"
+                  type="date"
+                  id="res-date"
+                  name="date"
+                  required
+                />
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="res-time">დრო <abbr title="სავალდებულო">*</abbr></label>
+                <select class="form__select" id="res-time" name="time" required>
+                  <option value="" disabled selected>აირჩიეთ დრო</option>
+                  <option value="12:00">12:00</option>
+                  <option value="13:00">13:00</option>
+                  <option value="14:00">14:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="16:00">16:00</option>
+                  <option value="17:00">17:00</option>
+                  <option value="18:00">18:00</option>
+                  <option value="19:00">19:00</option>
+                  <option value="20:00">20:00</option>
+                  <option value="21:00">21:00</option>
+                  <option value="22:00">22:00</option>
+                </select>
+              </div>
+            </div>
+
+
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="res-guests">სტუმართა რაოდენობა <abbr title="სავალდებულო">*</abbr></label>
+                <select class="form__select" id="res-guests" name="guests" required>
+                  <option value="" disabled selected>აირჩიეთ</option>
+                  <option value="1">1 სტუმარი</option>
+                  <option value="2">2 სტუმარი</option>
+                  <option value="3">3 სტუმარი</option>
+                  <option value="4">4 სტუმარი</option>
+                  <option value="5">5 სტუმარი</option>
+                  <option value="6">6 სტუმარი</option>
+                  <option value="7">7 სტუმარი</option>
+                  <option value="8">8 სტუმარი</option>
+                  <option value="9">9 სტუმარი</option>
+                  <option value="10+">10+ სტუმარი</option>
+                </select>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="res-area">სივრცის არჩევა</label>
+                <select class="form__select" id="res-area" name="area">
+                  <option value="" disabled selected>არ აქვს მნიშვნელობა</option>
+                  <option value="indoor">შიდა სივრცე</option>
+                  <option value="outdoor">გარე ტერასა</option>
+                  <option value="private">კერძო კაბინეტი</option>
+                </select>
+              </div>
+            </div>
+
+
+            <div class="form__group">
+              <label class="form__label" for="res-occasion">განსაკუთრებული მიზეზი</label>
+              <select class="form__select" id="res-occasion" name="occasion">
+                <option value="" disabled selected>არ არის</option>
+                <option value="birthday">დაბადების დღე 🎂</option>
+                <option value="anniversary">წლისთავი 💍</option>
+                <option value="business">საქმიანი შეხვედრა 💼</option>
+                <option value="family">ოჯახური სადილი 👨‍👩‍👧</option>
+                <option value="other">სხვა</option>
+              </select>
+            </div>
+
+
+            <div class="form__group">
+              <label class="form__label" for="res-notes">დამატებითი შენიშვნები</label>
+              <textarea
+                class="form__textarea"
+                id="res-notes"
+                name="notes"
+                placeholder="ალერგიები, სპეციალური მოთხოვნები, ან სხვა სასურველი ინფორმაცია..."
+              ></textarea>
+            </div>
+
+
+            <button type="submit" class="btn btn--primary" style="width: 100%; justify-content: center;">
+              ✅ ჯავშნის გაგზავნა
+            </button>
+
+
+          </form>
+        </div>
+
+
+      </div>
+    </section>
+
+
+    <!-- ========== MAP PLACEHOLDER ========== -->
+    <section class="section" aria-labelledby="location-title">
+      <div class="section__header">
+        <span class="section__tag">მდებარეობა</span>
+        <h2 class="section__title" id="location-title">როგორ მოგვნახოთ</h2>
+        <div class="gold-line" aria-hidden="true"></div>
+      </div>
+      <div class="map-placeholder" role="img" aria-label="რუქა — კახეთის ქ. 7, თელავი">
+        <div class="map-placeholder__icon" aria-hidden="true">📍</div>
+        <p>კახეთის ქ. 7, თელავი, საქართველო</p>
+        <a
+          href="https://maps.google.com/?q=Telavi,Georgia"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--outline"
+          style="margin-top: 0.5rem;"
+        >
+          Google Maps-ზე გახსნა
+        </a>
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <p class="footer__brand">Taverna Kakheti</p>
+        <p class="footer__tagline">კახური სამზარეულოს ტრადიცია, 1998 წლიდან.</p>
+        <div class="footer__social" aria-label="სოციალური ქსელები">
+          <button class="footer__social-btn" aria-label="Facebook">f</button>
+          <button class="footer__social-btn" aria-label="Instagram">ig</button>
+          <button class="footer__social-btn" aria-label="TikTok">tt</button>
+        </div>
+      </div>
+      <nav aria-label="სწრაფი ბმულები">
+        <p class="footer__col-title">ნავიგაცია</p>
+        <ul class="footer__links">
+          <li><a href="index.html">მთავარი</a></li>
+          <li><a href="menu.html">მენიუ</a></li>
+          <li><a href="about.html">ჩვენ შესახებ</a></li>
+          <li><a href="reservation.html">ჯავშანი</a></li>
+          <li><a href="contact.html">კონტაქტი</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer__col-title">სამუშაო საათები</p>
+        <ul class="footer__links">
+          <li>ორშ–პარ: 12:00–23:00</li>
+          <li>შაბ–კვი: 11:00–24:00</li>
+          <li>სადღესასწ.: 11:00–24:00</li>
+        </ul>
+      </div>
+      <address>
+        <p class="footer__col-title">კონტაქტი</p>
+        <ul class="footer__links">
+          <li>📍 კახეთის ქ. 7, თელავი</li>
+          <li>📞 +995 350 22 33 44</li>
+          <li>✉️ info@tavernakakheti.ge</li>
+        </ul>
+      </address>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2024 Taverna Kakheti. ყველა უფლება დაცულია.</span>
+      <span>შექმნილია ❤️-ით კახეთში</span>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
